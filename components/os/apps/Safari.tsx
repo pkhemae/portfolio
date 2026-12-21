@@ -63,11 +63,6 @@ export default function Safari({ api, payload, nav }: { api: OSApi; payload?: st
             )}
           </button>
         </div>
-        {post && (
-          <a href={`/blog/${post.slug}`} target="_blank" rel="noopener noreferrer" className="tool-btn" title="Ouvrir dans un nouvel onglet" aria-label="Ouvrir dans un nouvel onglet" data-no-drag>
-            <Glyph name="share" />
-          </a>
-        )}
         <ToolButton label="Page d'accueil" onClick={() => go("start")}>
           <Glyph name="plus" />
         </ToolButton>
@@ -171,9 +166,6 @@ function Article({ post, go }: { post: PostSummary; go: (p: Page) => void }) {
         <h1 className="text-[34px] font-bold tracking-tight leading-[1.15] mb-4">{post.title}</h1>
         <p className="text-[17px] mac-text-2 leading-relaxed mb-8">{post.description}</p>
         <div className="prose max-w-none safari-prose" dangerouslySetInnerHTML={{ __html: post.content }} />
-        <a href={`/blog/${post.slug}`} target="_blank" rel="noopener noreferrer" className="mt-10 inline-flex items-center gap-1.5 text-[13px] mac-accent-text">
-          Ouvrir la page publique <Glyph name="external" size={13} />
-        </a>
       </article>
     </div>
   );
