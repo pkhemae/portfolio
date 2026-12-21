@@ -418,8 +418,6 @@ export function Glyph({ name, size = 16 }: { name: string; size?: number }) {
       return <svg {...common}><rect x="3" y="5" width="18" height="14" rx="3" /><path d="M9 5v14" /></svg>;
     case "search":
       return <svg {...common}><circle cx="11" cy="11" r="6" /><path d="M20 20l-4.5-4.5" /></svg>;
-    case "share":
-      return <svg {...common}><path d="M12 3v12M8 7l4-4 4 4" /><path d="M6 11v8a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2v-8" /></svg>;
     case "plus":
       return <svg {...common}><path d="M12 5v14M5 12h14" /></svg>;
     case "lock":

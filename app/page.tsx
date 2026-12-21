@@ -1,4 +1,3 @@
-import Link from "next/link";
 import Experience from "../components/experience/Experience";
 import { getAllPostsWithContent } from "../lib/posts";
 
@@ -18,7 +17,7 @@ export default async function Home() {
         <ul>
           {posts.map((p) => (
             <li key={p.slug}>
-              <Link href={`/blog/${p.slug}`}>{p.title}</Link> — {p.description}
+              {p.title} — {p.description}
             </li>
           ))}
         </ul>

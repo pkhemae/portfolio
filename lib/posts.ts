@@ -54,17 +54,6 @@ export async function getAllPostsWithContent(): Promise<Post[]> {
     return Promise.all(summaries.map((p) => getPostData(p.slug)));
 }
 
-export function getAllPostSlugs() {
-    const fileNames = fs.readdirSync(postsDirectory);
-    return fileNames.map((fileName) => {
-        return {
-            params: {
-                slug: fileName.replace(/\.md$/, ""),
-            },
-        };
-    });
-}
-
 export async function getPostData(slug: string): Promise<Post> {
     const fullPath = path.join(postsDirectory, `${slug}.md`);
     const fileContents = fs.readFileSync(fullPath, "utf8");
